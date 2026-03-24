@@ -124,15 +124,6 @@ FPs Saved = Sum of all position reward FPs × Ratio
 - **User Cost:** The net FP the GB owner must fund — what remains after investor contributions
 - **Total Bonus Rewards per Position:** Cumulative BP and medals that each position (P1–P5) earns across the entire level range
 
-### Ratio Explanation
-The ratio represents the market rate: how much FP an investor puts in per 1 FP they receive as a reward. Common values:
-- **1.9** (default) — standard market rate
-- **2.0** — high-value FP (investors pay more per reward FP)
-- **1.5** — lower-value FP (investors pay less per reward FP)
-- **1.0** — investors break even
-
-A higher ratio means more FP saved for the owner (investors contribute more per reward FP).
-
 ## Data Structure
 
 The bot uses the `gbs-3571d88.json` file which contains:
